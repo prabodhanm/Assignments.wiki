@@ -1,6 +1,6 @@
 # Spark Content
 
-## Day 2 Content
+## Day 2
 
 1) Setup Eclipse
 2) Jupyter Installation
@@ -8,7 +8,7 @@
 4) Assignments
 
 
-## Day 3 Content
+## Day 3
 
 1) Pair RDDs
 2) Programming with Pair RDDs
@@ -16,7 +16,7 @@
 4) Spark Inner Architecture
 6) Assignments
 
-## Day 4 Content
+## Day 4
 
 1) Programming with DataFrames
 2) Programming with DataSets
