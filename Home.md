@@ -1,5 +1,11 @@
 # Spark Content
 
+## Day 1
+1) Introduction to Spark
+2) Why Spark?
+3) Difference between Spark and MapReduce
+4) RDD
+
 ## Day 2
 
 1) Setup Eclipse
