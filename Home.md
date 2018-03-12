@@ -33,7 +33,11 @@
 
 ## Day 4
 
-1) Programming with DataFrames
-2) Programming with DataSets
+1) RDD Joins
+   A) Inner join
+   B) Left-Outer Join
+   C) Right-Outer Join
+2) Introduction to DataFrames
+3) Difference between RDD and DataFrame
 3) What is Parallelism
 4) Assignments
