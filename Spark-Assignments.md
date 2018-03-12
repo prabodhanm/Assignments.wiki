@@ -36,3 +36,13 @@ Use "Shakespeare.txt" file from DataSet folder as an input file
 
      a) Use PartyComplaints.csv file from DataSet folder as an input file
      b) Write a program to find the party who is having maximum number of complaints
+
+
+
+***
+
+# DataFrame
+
+    a) Write a spark program to get top 3 crime types based on the number of incidents happened area wise.
+    b) Input file : crimes.csv
+    c) File is uploaded to Dataset folder
