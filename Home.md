@@ -47,8 +47,6 @@
 
 ## Day 5
 
-###Spark SQL
-
 1) Introduction to Spark Sql
 2) Spark SQL joins
 3) Using Strongly typed Dataset
