@@ -24,7 +24,7 @@
       Write a program to find the number of occurrences of first character in each word of a file
       e.g. in the below statement
       With over 100 prestigeous awards to our credit and expertise perfected over 48 years.
-   ###output
+      ### Output
       (W, 1)
       (o, 3)
       (p,1) 
