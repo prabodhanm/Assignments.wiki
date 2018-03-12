@@ -46,3 +46,36 @@ Use "Shakespeare.txt" file from DataSet folder as an input file
     a) Write a spark program to get top 3 crime types based on the number of incidents happened area wise.
     b) Input file : crimes.csv
     c) File is uploaded to Dataset folder
+
+
+***
+# Other
+
+### Stock
+
+The file stock.csv contains a daily closing price of a few stocks.
+
+	- Load this file as a DataFrame / DataSet / RDD
+	- Compute the average daily return of every stock for each date. Print the result in the below format
+	----------------------------------------------------------------------
+	Date			Average_Return
+	----------------------------------------------------------------------
+	yyyy-MM-dd		Return of all stocks on 
+				that date
+	----------------------------------------------------------------------
+
+
+
+### Late payment
+
+    a) Give me the details of the customers who have record of making late payment for last 3 consecutive months.
+    b) Give me the details of the customers who have have been making payment on time for last 1 year.
+    c) File loan.csv is under Dataset folder
+
+
+
+### Sentiment Analysis
+
+File "Amazon_Cells_Labelled.txt" contains all the sentiment sentences which contains various positive and negative statements
+
+Give me the approximate number of positive and negative statements in this file
