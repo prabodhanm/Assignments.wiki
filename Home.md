@@ -29,15 +29,34 @@
    B) GroupByKey
    C) SortByKey
 5) Difference between ReduceByKey and GroupByKey
-6) Assignments
-
-## Day 4
-
-1) RDD Joins
+6) RDD Joins
    A) Inner join
    B) Left-Outer Join
    C) Right-Outer Join
-2) Introduction to DataFrames
-3) Difference between RDD and DataFrame
-3) What is Parallelism
+7) Assignments
+
+## Day 4
+
+
+1) Introduction to DataFrames
+2) Difference between RDD and DataFrame
+3) Use of case class and StructType to apply the schema to DF
+4) DataFrame Aggregations
+5) DataFrame Joins
+6) Assignments
+
+## Day 5
+
+###Spark SQL
+
+1) Introduction to Spark Sql
+2) Spark SQL joins
+3) Using Strongly typed Dataset
 4) Assignments
+
+## Day 6
+
+1) How to submit a spark job
+2) Spark Deployment modes
+3) Reading and write a data on Microsoft azure storage blob
+4) Running a spark program on hdinsight spark cluster
