@@ -4,22 +4,31 @@
 1) Introduction to Spark
 2) Why Spark?
 3) Difference between Spark and MapReduce
-4) RDD
+4) Pre-requisites for Spark and Spark Installation
+5) Setup Spark with Eclipse
+
 
 ## Day 2
 
-1) Setup Eclipse
-2) Jupyter Installation
-3) Programming With RDDs.
-4) Assignments
+### RDD Basics
+1) RDD Basics
+2) Creating RDDs
+3) Map, flatMap and Filter Transformation with RDDs
+4) Difference between Map and flatMap
+5) Actions in Spark RDD
+6) Assignments
 
 
 ## Day 3
 
-1) Pair RDDs
-2) Programming with Pair RDDs
-3) RDD Joins
-4) Spark Inner Architecture
+1) Spark Architecture and Components
+2) Introduction to Pair RDDs
+3) Map and filter operations on Pair RDDs
+4) Aggregations in Spark
+   A) ReduceByKey
+   B) GroupByKey
+   C) SortByKey
+5) Difference between ReduceByKey and GroupByKey
 6) Assignments
 
 ## Day 4
