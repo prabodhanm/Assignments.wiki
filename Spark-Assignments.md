@@ -21,14 +21,10 @@
 
 1. ### First Character occurrences
 
-Write a program to find the number of occurrences of first character in each word of a file
-
-e.g. in the below statement
-
-With over 100 prestigeous awards to our credit and expertise perfected over 48 years.
-
+      Write a program to find the number of occurrences of first character in each word of a file
+      e.g. in the below statement
+      With over 100 prestigeous awards to our credit and expertise perfected over 48 years.
 ### output
-
 (W, 1)
 (o, 3)
 (p,1) 
@@ -36,8 +32,7 @@ With over 100 prestigeous awards to our credit and expertise perfected over 48 y
 
 Use "Shakespeare.txt" file from DataSet folder as an input file
 
-
 2. ### Maximum Party Complaints
 
-    a) Use PartyComplaints.csv file from DataSet folder as an input file
-    b) Write a program to find the party who is having maximum number of complaints
+     a) Use PartyComplaints.csv file from DataSet folder as an input file
+     b) Write a program to find the party who is having maximum number of complaints
