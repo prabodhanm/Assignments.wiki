@@ -58,5 +58,5 @@
 
 1) How to submit a spark job
 2) Spark Deployment modes
-3) Reading and write a data on Microsoft azure storage blob
+3) Read and write a data on Microsoft azure storage blob
 4) Running a spark program on hdinsight spark cluster
