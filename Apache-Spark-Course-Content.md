@@ -16,7 +16,7 @@ Spark is an open source processing engine built around speed, ease of use, and a
   * How it runs on top of Hadoop, standalone, or in the cloud. It can access diverse data sources such as HDFS,  HBase, or 
     S3.
 
-### Courses
+### Course Level
 
 * [Spark Basics](https://github.com/prabodhanm/SparkCourseContent/wiki/Spark-Basics)<br/>
 **_Start your spark Journey Here_**
