@@ -8,6 +8,7 @@ Learn the fundamentals of Spark, the technology that is revolutionizing the anal
 Spark is an open source processing engine built around speed, ease of use, and analytics. If you have large amounts of data that requires low latency processing that a typical MapReduce program cannot provide, Spark is the way to go.
 
 ### Learn
+```
   * How it gives 100x faster than Map Reduce for iterative algorithms or interactive data mining.
   * How it provides in-memory cluster computing for lightning fast speed and supports Java, Python, and Scala APIs for 
     ease of development.
@@ -15,7 +16,7 @@ Spark is an open source processing engine built around speed, ease of use, and a
     seamlessly in the same application.
   * How it runs on top of Hadoop, standalone, or in the cloud. It can access diverse data sources such as HDFS,  HBase, or 
     S3.
-
+```
 ### Course Level
 
 * [Spark Basics](https://github.com/prabodhanm/SparkCourseContent/wiki/Spark-Basics)<br/>
