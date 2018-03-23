@@ -9,7 +9,7 @@ Spark is an open source processing engine built around speed, ease of use, and a
 
 ### Learn
 ```
-  * How it gives 100x faster than Map Reduce for iterative algorithms or interactive data mining.
+  * How it gives 100x faster speed than Map Reduce for iterative algorithms or interactive data mining.
   * How it provides in-memory cluster computing for lightning fast speed and supports Java, Python, and Scala APIs for 
     ease of development.
   * How it can handle a wide range of data processing scenarios by combining SQL, streaming and complex analytics together 
