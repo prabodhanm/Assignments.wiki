@@ -20,5 +20,5 @@ Spark is an open source processing engine built around speed, ease of use, and a
 ```
 ### Course Level
 
-*[Spark Basics](https://github.com/prabodhanm/SparkCourseContent/wiki/Spark-Basics) <br />
-     _**Start your Spark journey here**_
+* [Spark Basics](https://github.com/prabodhanm/SparkCourseContent/wiki/Spark-Basics) <br />
+  &nbsp;&nbsp;_**Start your Spark journey here**_
