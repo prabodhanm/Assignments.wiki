@@ -21,3 +21,4 @@ Spark is an open source processing engine built around speed, ease of use, and a
 ### Course Level
 
 |Spark Basics|Advance Spark|Expert
+|------------|-------------|-------
