@@ -1,5 +1,5 @@
 # ABOUT THIS COURSE
- Description
+ ### Description
 
 ***
 Learn the fundamentals of Spark, the technology that is revolutionizing the analytics and big data world!
